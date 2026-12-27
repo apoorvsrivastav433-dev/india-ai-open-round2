@@ -1,0 +1,8 @@
+warehouse.duckdb
+data/*.csv
+data/*.zip
+data/*.xlsx
+__pycache__/
+*.pyc
+.venv/
+reports/*.pdf.tmp
